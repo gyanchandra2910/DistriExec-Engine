@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  worker:
+    build: .
+    privileged: true
+    volumes:
+      - /proc:/proc:ro
+      - /sys:/sys:ro
+    ports:
+      - "8001-8020:8080"
+    deploy:
+      replicas: 20
