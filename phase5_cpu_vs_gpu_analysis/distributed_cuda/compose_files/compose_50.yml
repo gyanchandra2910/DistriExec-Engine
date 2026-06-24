@@ -1,0 +1,772 @@
+version: '3.8'
+
+services:
+  master:
+    build:
+      context: ../master
+    command: ["50"]
+    ports:
+      - "8080:8080"
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker1:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker2:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker3:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker4:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker5:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker6:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker7:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker8:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker9:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker10:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker11:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker12:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker13:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker14:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker15:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker16:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker17:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker18:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker19:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker20:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker21:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker22:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker23:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker24:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker25:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker26:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker27:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker28:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker29:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker30:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker31:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker32:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker33:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker34:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker35:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker36:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker37:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker38:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker39:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker40:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker41:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker42:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker43:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker44:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker45:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker46:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker47:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker48:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker49:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker50:
+    build:
+      context: ../worker
+    depends_on:
+      - master
+    networks:
+      - cuda_net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+networks:
+  cuda_net:
+    driver: bridge
